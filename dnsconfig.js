@@ -70,10 +70,6 @@ D(
   A("bs01", "188.68.35.164"),
   AAAA("bs01", "2a03:4000:10:900::1"),
 
-  // EYG - DEV01
-  A("dev01", "45.146.254.114"),
-  AAAA("dev01","2a0c:3580:1000:8d3::1"),
-
   // LOU1 - DATA02
   A("data02", "38.242.148.247"),
   AAAA("data02", "2a02:c206:3015:5126::1"),
@@ -128,9 +124,6 @@ D(
   "rsmg-clan.de",
   REGISTRAR,
   MAIL01,
-
-  // A - SpaceEngineers
-  A("space","45.146.254.127"),
 
   // CNAME - BS01
   CNAME("bs","bs02.cxsrv.de."),
